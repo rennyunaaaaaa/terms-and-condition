@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bot terms of service</title>
+<meta name="claude:search" content="Terms of service for two Discord bots, the Secret Santa bot Magenta and the idol survival game Produce Discord 101. A plain legal document with a summary table, a table of contents and numbered sections on acceptable use, game rules, availability and liability.">
+<meta name="description" content="Terms of service for the Secret Santa bot (Magenta) and Produce Discord 101 on Discord.">
+<meta property="og:title" content="Terms of service">
+<meta property="og:description" content="Terms for the Secret Santa bot (Magenta) and Produce Discord 101 on Discord.">
+<meta property="og:url" content="https://rennyunaaaaaa.github.io/terms-and-condition/">
+<meta name="theme-color" content="#a3102a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+<style>
+/* VOICE work: a legal page people skim for the part that affects them
+   IDEA a printed terms sheet: summary up front, numbered clauses, one column
+   PICTURE the two-bot summary table at the top, one column per bot
+   COLOUR white, ink, cranberry for Secret Santa and links, pink for Produce Discord 101
+   TYPE Inter throughout
+   LAYOUT one 760px column on every screen; tables scroll sideways on a phone */
+:root{color-scheme:light;--bg:#fff;--ink:#1d1a1f;--soft:#5f5763;--line:#e6e1e8;--panel:#f8f6f9;--red:#b3122e;--pink:#c2185b;--rose:#fde8ec;--pinkbg:#fce4f0}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Inter,system-ui,sans-serif;overflow-x:clip}
+.top{background:#a3102a;color:#fff}
+.top .in{max-width:760px;margin:0 auto;padding:14px 16px;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}
+.top b{font-size:17px}
+.top a{color:#fff;font-weight:600}
+main{max-width:760px;margin:0 auto;padding:40px 16px 56px}
+h1{font-size:clamp(32px,5vw,44px);line-height:1.1;letter-spacing:-.02em;margin:0 0 8px}
+.meta{color:var(--soft);margin:0 0 24px}
+h2{font-size:22px;line-height:1.3;margin:44px 0 10px;padding-top:14px;border-top:1px solid var(--line);scroll-margin-top:16px}
+h3{font-size:17px;margin:22px 0 6px}
+p{margin:0 0 14px}
+ul{padding-left:22px;margin:0 0 14px}
+li{margin:4px 0}
+a{color:var(--red);text-underline-offset:3px}
+code{font-family:ui-monospace,Consolas,monospace;font-size:.9em;background:var(--panel);border:1px solid var(--line);border-radius:5px;padding:0 5px}
+.bots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0 0 24px}
+.bot{border:1px solid var(--line);border-top:5px solid var(--red);border-radius:12px;padding:16px 18px}
+.bot.pd{border-top-color:var(--pink)}
+.bot b{display:block;font-size:18px}
+.bot span{display:block;color:var(--soft);font-size:15px;margin:2px 0 8px}
+.bot a{font-size:15px;font-weight:600}
+.tbl{overflow-x:auto;margin:8px 0 18px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{font-size:13.5px;font-weight:800;color:var(--soft);border-bottom-width:2px}
+th.ss{color:var(--red)}
+th.pd{color:var(--pink)}
+.toc{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin:0 0 8px}
+.toc ol{margin:0;padding-left:22px;columns:2;column-gap:28px}
+.toc li{margin:2px 0;break-inside:avoid}
+.tag{display:inline-block;font-size:13px;font-weight:800;padding:1px 9px;border-radius:999px;margin-right:6px}
+.tag.ss{background:var(--rose);color:var(--red)}
+.tag.pd{background:var(--pinkbg);color:var(--pink)}
+footer{max-width:760px;margin:0 auto;padding:20px 16px 40px;border-top:1px solid var(--line);color:var(--soft);font-size:14px}
+@media(max-width:600px){.bots{grid-template-columns:minmax(0,1fr)}.toc ol{columns:1}table{font-size:14px}th,td{padding:7px 6px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="in"><b>Bot terms of service</b><a href="https://rennyunaaaaaa.github.io/privacy-policy/">Privacy policy</a></div></header>
+<main>
+<h1>Terms of service</h1>
+<p class="meta">Effective 11 December 2026</p>
+
+<div class="bots">
+  <div class="bot"><b>Secret Santa bot</b><span>Appears in Discord as Magenta. Runs a Secret Santa: sign-ups, a random draw, wishlists and point-limited gifts.</span><a href="https://rennyunaaaaaa.github.io/secretsanta-docs/">Documentation</a></div>
+  <div class="bot pd"><b>Produce Discord 101</b><span>An idol survival battle royale game. Players join a season and the bot plays it out at random.</span><a href="https://rennyunaaaaaa.github.io/produce-discord-101-docs/">Documentation</a></div>
+</div>
+
+<h3>In short</h3>
+<div class="tbl"><table>
+  <thead><tr><th></th><th class="ss">Secret Santa bot</th><th class="pd">Produce Discord 101</th></tr></thead>
+  <tbody>
+    <tr><td><b>Cost</b></td><td>Free</td><td>Free</td></tr>
+    <tr><td><b>Real money or prizes</b></td><td>None. Gifts are in-game items that organizers hand out themselves.</td><td>None. Results are just for fun.</td></tr>
+    <tr><td><b>Who's in charge of a game</b></td><td>The event's organizers</td><td>Whoever opened recruitment</td></tr>
+    <tr><td><b>Your main responsibility</b></td><td>Keep wishlists, notes and anonymous messages kind</td><td>Play fair and don't spam the bot</td></tr>
+    <tr><td><b>Guaranteed uptime</b></td><td>No</td><td>No</td></tr>
+  </tbody>
+</table></div>
+
+<nav class="toc" aria-label="Contents"><ol>
+  <li><a href="#about">About these terms</a></li>
+  <li><a href="#eligibility">Who can use the bots</a></li>
+  <li><a href="#use">Acceptable use</a></li>
+  <li><a href="#santa">Secret Santa bot</a></li>
+  <li><a href="#produce">Produce Discord 101</a></li>
+  <li><a href="#admins">Server owners and admins</a></li>
+  <li><a href="#availability">Availability and data loss</a></li>
+  <li><a href="#content">Your content</a></li>
+  <li><a href="#ip">Ownership</a></li>
+  <li><a href="#liability">Disclaimer and liability</a></li>
+  <li><a href="#ending">Suspension and ending</a></li>
+  <li><a href="#changes">Changes and contact</a></li>
+</ol></nav>
+
+<h2 id="about">1. About these terms</h2>
+<p>These terms cover two Discord bots run by <a href="https://github.com/rennyunaaaaaa">@rennyunaaaaaa</a> ("we", "us"): the Secret Santa bot and Produce Discord 101. By using either bot, adding it to a server, or taking part in one of its games, you agree to these terms.</p>
+<p>You must also follow Discord's <a href="https://discord.com/terms">Terms of Service</a> and <a href="https://discord.com/guidelines">Community Guidelines</a>. If anything here conflicts with them, Discord's rules win. How we handle data is explained in the <a href="https://rennyunaaaaaa.github.io/privacy-policy/">privacy policy</a>.</p>
+
+<h2 id="eligibility">2. Who can use the bots</h2>
+<p>You can use the bots if you're allowed to use Discord, which means meeting Discord's minimum age in your country. If you're under the age of majority where you live, make sure a parent or guardian is fine with you using them.</p>
+
+<h2 id="use">3. Acceptable use</h2>
+<p>When using either bot, don't:</p>
+<ul>
+  <li>harass, threaten or bully anyone, including through anonymous messages, wishlist notes or gift notes;</li>
+  <li>post hateful, sexual, violent or otherwise inappropriate content in anything the bot passes on to others;</li>
+  <li>spam commands or buttons, use scripts or self-bots, or try to overload the bots;</li>
+  <li>exploit bugs to change results, see things you shouldn't, or affect other servers;</li>
+  <li>pretend to be an organizer, the bot, or another person.</li>
+</ul>
+<p>If you find a bug that lets you do any of this, please tell us instead of using it.</p>
+
+<h2 id="santa">4. Secret Santa bot</h2>
+<ul>
+  <li><b>Organizers run the event.</b> The person who creates an event and their co-organizers decide who takes part, set exclusions, check gifts, and choose when to deliver. They can remove players, send gifts back, and end the event.</li>
+  <li><b>Gifts are not real purchases.</b> The bot only records which wishlist items a Santa picked. The items themselves, such as albums, sets and Flakes, are handed out by the organizers in whatever game or community they belong to. We don't hold, sell or guarantee any items or rewards.</li>
+  <li><b>Organizers are responsible for rewards.</b> If an organizer doesn't hand out the rewards after delivery, that's between you and them. We can't step in.</li>
+  <li><b>Anonymous messages must stay kind.</b> <code>message-giftee</code> hides your name from your giftee, but organizers can see who is paired with whom. Misusing it breaks these terms.</li>
+  <li><b>Delivery is final.</b> Once organizers run <code>final</code>, gifts and notes are sent and can't be recalled.</li>
+</ul>
+
+<h2 id="produce">5. Produce Discord 101</h2>
+<ul>
+  <li><b>It's a game of chance.</b> After you join, every result is random. Placements, styles and eliminations say nothing about you as a person.</li>
+  <li><b>It's fan-made fiction.</b> Produce Discord 101 isn't affiliated with Discord, Mnet, any broadcaster, or any entertainment agency. Real idols' names may appear as fictional show staff, such as judges or coaches. Nothing they "say" in the game was said by them.</li>
+  <li><b>Your @username is shown.</b> Your trainee competes under your Discord @username, and results are posted in the channel where the season runs.</li>
+  <li><b>Stats are for fun.</b> Career stats may be corrected, reset or lost, and have no value outside the game.</li>
+  <li><b>Self-hosted copies.</b> Anyone given access to run their own copy is responsible for that copy and how it's used.</li>
+</ul>
+
+<h2 id="admins">6. Server owners and admins</h2>
+<p>If you add a bot to a server, you're responsible for where it can post and who can use its commands. You can limit commands to certain roles or channels under <b>Server Settings → Integrations</b>. Remove the bot at any time to stop it from working in your server.</p>
+
+<h2 id="availability">7. Availability and data loss</h2>
+<p>Both bots are hobby projects provided for free. We don't promise they'll always be online, bug-free, or kept running forever. Either bot may go offline, change, or shut down at any time, with or without notice.</p>
+<ul>
+  <li>A Produce Discord 101 season in progress is lost if the bot restarts.</li>
+  <li>Secret Santa events are saved, but data can still be lost to a fault. Keep your own note of anything important, such as the gifts you need to hand out.</li>
+</ul>
+
+<h2 id="content">8. Your content</h2>
+<p>You own what you write, such as wishlist entries, notes and messages. By submitting it, you let us store it and show it to the people the game sends it to (for example, your Santa or the organizers), only for running the game. You're responsible for making sure it follows these terms.</p>
+
+<h2 id="ip">9. Ownership</h2>
+<p>The bots' code, names, artwork and documentation belong to their creator. You may not copy, resell, or claim them as your own. Discord and other names mentioned belong to their owners.</p>
+
+<h2 id="liability">10. Disclaimer and liability</h2>
+<p>The bots are provided "as is" and "as available", without warranties of any kind. As far as the law allows, we aren't liable for any loss or harm that comes from using the bots, including lost data, lost items or rewards, outages, or the behaviour of other users or organizers. Some places don't allow these limits, so they apply only as far as your local law permits.</p>
+
+<h2 id="ending">11. Suspension and ending</h2>
+<p>We may block a user or server from either bot if these terms are broken, or if we need to protect other users or the bots. You can stop using the bots at any time by leaving their games and, for server admins, removing them from your server.</p>
+
+<h2 id="changes">12. Changes and contact</h2>
+<p>We may update these terms. When we do, we'll change the effective date above. Using the bots after an update means you accept the new terms.</p>
+<p>Questions, reports, or a bug to share? Contact <a href="https://github.com/rennyunaaaaaa">@rennyunaaaaaa on GitHub</a>.</p>
+</main>
+<footer>Covers the Secret Santa bot (Magenta) and Produce Discord 101. See also the <a href="https://rennyunaaaaaa.github.io/privacy-policy/">privacy policy</a>.</footer>
+</body>
+</html>
